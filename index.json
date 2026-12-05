@@ -4,7 +4,7 @@
   "url": "https://vr-voyage.github.io/vpm-repository/index.json",
   "author": "Voyage Voyage",
   "packages": {
-        "io.github.vr-voyage.3d-model-loader": {
+    "io.github.vr-voyage.3d-model-loader": {
       "versions": {
         "1.2.0": {
           "name": "io.github.vr-voyage.3d-model-loader",
@@ -29,6 +29,25 @@
     },
     "io.github.vr-voyage.3d-model-loader.tablet": {
       "versions": {
+        "1.0.1": {
+          "name": "io.github.vr-voyage.3d-model-loader.tablet",
+          "displayName": "Voyage 3D Model Loader Tablet - \u30ea\u30c3\u30bf\u30d6",
+          "version": "1.0.1",
+          "description": "Provides a tablet to load 3D Models in-game",
+          "gitDependencies": {},
+          "vpmDependencies": {
+            "io.github.vr-voyage.3d-model-loader": ">=1.2.0"
+          },
+          "author": {
+            "name": "Voyage Voyage",
+            "email": "voyage@dontcontactmebymail.com",
+            "url": "https://github.com/vr-voyage"
+          },
+          "legacyFolders": {},
+          "legacyFiles": {},
+          "unity": "2022.3",
+          "url": "https://github.com/vr-voyage/vrchat-3d-model-loader-tablet/releases/download/v1.0.1/vrchat-3d-model-loader-tablet-v1.0.1.zip"
+        },
         "1.0.0": {
           "name": "io.github.vr-voyage.3d-model-loader.tablet",
           "displayName": "Voyage 3D Model Loader Tablet",
